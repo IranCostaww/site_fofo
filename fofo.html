@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Fofo</title>
+    <style>                                             
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #fff0f5; /* Rosa bem clarinho */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        h1 { color: #db7093; }
+
+        .botao-fofo {
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            background-color: #ff69b4;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: transform 0.2s, background-color 0.2s;
+            box-shadow: 0 4px 15px rgba(255, 105, 180, 0.3);
+        }
+
+        .botao-fofo:hover {
+            background-color: #ff1493;
+            transform: scale(1.1);
+        }
+
+        #mensagem {
+            margin-top: 20px;
+            font-size: 1.5rem;
+            color: #d02090;
+            height: 30px; /* Reserva o espaço */
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Você recebeu um carinho!</h1>
+    
+    <button class="botao-fofo" onclick="revelarSurpresa()">Clique aqui 🌸</button>
+    
+    <div id="mensagem"></div>
+
+    <script>
+        function revelarSurpresa() {
+            const msg = document.getElementById('mensagem');
+            msg.innerHTML = "Você é uma pessoa incrível! ❤️";
+            
+            // Um efeito extra: mudar a cor do fundo suavemente
+            document.body.style.backgroundColor = "#ffe4e1";
+        }
+    </script>
+
+</body>
+</html>
